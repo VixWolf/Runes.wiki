@@ -1,6 +1,6 @@
 # Runes 0.1.0
 
-This is a passion project made by Vix, in collaboration with H0 and MXW.
+This is a passion project made by Vix, in collaboration with RNT and MXW.
 
 Runes is a game based off of magic stones that allow you to use the abilities contained within them. These runes, as we call them, can be found in nature or taken from the carcass of magical creatures such as dragons, elves, monsters, etc. 
 
